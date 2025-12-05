@@ -11,7 +11,7 @@ export default function Home() {
                     <div className="flex flex-col gap-2 lg:gap-5 text-center lg:text-start items-center lg:items-start justify-center">
                         <span className="lg:text-4xl text-xl font-light">Olá Mundo, eu sou</span>
                         <h1 className="flex flex-col font-semibold text-5xl lg:text-8xl">Eryk Olliver</h1>
-                        <h2 className="animate-pulse text-xl lg:text-2xl font-light uppercase italic">DESENVOLVEDOR • FRONT-END</h2>
+                        <h2 className="animate-pulse text-xl lg:text-2xl font-light uppercase italic">DESENVOLVEDOR web • FRONT-END</h2>
                     </div>
                     <p className="lg:text-xl text-sm w-full text-center lg:text-start">
                         Desenvolvo <span className="text-deep_sea"> aplicações </span>modernas e <span className="text-deep_sea"> eficientes </span>, com foco em <span className="text-deep_sea"> interfaces </span>

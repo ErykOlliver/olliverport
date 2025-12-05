@@ -36,6 +36,7 @@ export default function Projects() {
                                 'Figma',
                             ]}
                             github="https://github.com/ErykOlliver/Pixel-Power---Transforme-ideias-em-pixels"
+                            page="https://pixelpower.vercel.app/"
                             plataform="Aplicação Web"
                             function="Programador, Designer UI/UX"
                             designer="Eryk Olliver"
@@ -93,6 +94,28 @@ export default function Projects() {
                             function="Programador"
                             designer="VEHA"
                             designer_page="https://www.figma.com/community/file/1260888393015798147/landing-page-gym-template-in-figma"
+                        />
+                        <ProjectItem
+                            id={6}
+                            title="Appolly"
+                            summary="Um ótimo aplicativo torna sua vida melhor."
+                            description="Em Desenvolvimento"
+                            thumb='/thumbs/appolly.png'
+                            stack={[
+                                'Typescript',
+                                'Figma',
+                                'Vite',
+                                'Git',
+                                'GitHub',
+                                'ESLint',
+                                'TailwindCSS',
+                                'React',
+                            ]}
+                            plataform="Aplicação Web"
+                            github="https://github.com/ErykOlliver/appolly"
+                            function="Programador"
+                            designer="Zelal Hossain"
+                            designer_page="https://www.figma.com/@jstemplate"
                         />
                     </ProjectList>
                     <ProjectList title="GameDev" icon={<Pickaxe className="lg:size-8 size-6" />}>
